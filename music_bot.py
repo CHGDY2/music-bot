@@ -6,7 +6,8 @@ import asyncio
 from collections import deque
 
 # ==================== CONFIG ====================
-BOT_TOKEN = ""  # ใส่ Token ของคุณ
+import os
+BOT_TOKEN = os.environ.get("BOT_TOKEN")
 
 # ==================== YT-DLP OPTIONS ====================
 YDL_OPTS = {
